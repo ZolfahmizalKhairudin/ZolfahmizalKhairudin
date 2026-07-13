@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Zolfahmizal 👋
+# Hi, I'm Zolfahmizal
 
 Computer Science student @ Universiti Teknologi MARA (UiTM) · Building full-stack apps and the occasional horror game
 
@@ -8,7 +8,7 @@ Computer Science student @ Universiti Teknologi MARA (UiTM) · Building full-sta
 
 ---
 
-### 🔭 Currently working on
+### Currently working on
 
 - **Plainsight** — a web-based legal agreement checker with AI-powered clause analysis (Laravel · Groq API), built as my Final Year Project
 - **HazPin** — a crowdsourcing hazard-reporting Android app with live map tracking and an admin dashboard
@@ -17,7 +17,7 @@ Computer Science student @ Universiti Teknologi MARA (UiTM) · Building full-sta
 
 `Java` `PHP` `Laravel` `MySQL` `Python` `React` `FastAPI` `Android Studio` `Groq API`
 
-### 📌 Featured repositories
+### Featured repositories
 
 | Repo | Description |
 |---|---|
@@ -25,7 +25,7 @@ Computer Science student @ Universiti Teknologi MARA (UiTM) · Building full-sta
 | [HazPin](https://github.com/ZolfahmizalKhairudin/HazPin) | Crowdsourced hazard reporting app — Java, Android Studio, PHP/MySQL, Google Maps |
 | [Gold-Zakat-Calculator](https://github.com/ZolfahmizalKhairudin/Gold-Zakat-Calculator) | Zakat calculator Android app — ICT602 Mobile Technology |
 
-### 📊 Stats
+### Stats
 
 <div align="center">
 
@@ -38,6 +38,6 @@ Computer Science student @ Universiti Teknologi MARA (UiTM) · Building full-sta
 
 <div align="center">
 
-📫 Reach me on [Instagram](https://www.instagram.com/zolfahmoi)
+Reach me on [Instagram](https://www.instagram.com/zolfahmoi)
 
 </div>
