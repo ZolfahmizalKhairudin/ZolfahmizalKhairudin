@@ -15,7 +15,7 @@
 ```
 🎓 Studying Computer Science @ UiTM
 🧠 Building Plainsight — an AI that reads the fine print so you don't have to
-📍 Reporting hazards with HazPin
+📍  Reporting hazards with HazPin
 👻 Occasionally scaring people with Pygame horror games on the side
 ```
 
