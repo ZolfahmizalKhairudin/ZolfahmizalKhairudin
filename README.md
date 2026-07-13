@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Zolfahmizal
+# Hi, I'm Zolfahmizal.
 
 *CS student by day, horror game dev by night*
 
