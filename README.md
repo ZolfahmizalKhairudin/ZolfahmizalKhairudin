@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="60" />
-
 # hey, I'm Zolfahmizal 👋
 
 *CS student by day, horror game dev by night* 🎮🌙
