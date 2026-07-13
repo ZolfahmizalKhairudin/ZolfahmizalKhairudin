@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Zolfahmizal 👋
+# Hi, I'm Zolfahmizal
 
-*CS student by day, horror game dev by night* 🎮🌙
+*CS student by day, horror game dev by night*
 
-<img src="(https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTExMWg4aW4zYTN5OXQ3MTIyOWt1dGRlNXN2NDU2cjBmZXlkNzQ2YSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RVCJ3vwebUGDpoy7Tm/giphy.gif)" width="300" />
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTExMWg4aW4zYTN5OXQ3MTIyOWt1dGRlNXN2NDU2cjBmZXlkNzQ2YSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RVCJ3vwebUGDpoy7Tm/giphy.gif" width="300" />
 
 </div>
 
@@ -20,7 +20,7 @@
 ```
 
 <div align="center">
-<img src="https://media.giphy.com/media/hEc4k5pN17GZq/giphy.gif" width="280" />
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcW15aTJ3ZWgwMHc5OG9mdDBrZDY2dWN4c29ycGZvdzNieWp1cWxzNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2lu3fIfUbfTStOIXx1/giphy.gif" width="280" />
 </div>
 
 ### 🛠 My toolbox
@@ -86,7 +86,7 @@ Java · Android Studio
 
 📫 Find me on [Instagram](https://www.instagram.com/zolfahmoi)
 
-<img src="https://media.giphy.com/media/xT0xezQGU5xCDJuCPe/giphy.gif" width="150" />
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3duNXYyNTdvZWE1ZXI2ZHBpdW1jaHA5Mmxjcm80M3phY3FmM2g4NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/T7VmKwaQNncLfxDmjz/giphy.gif" width="150" />
 
 *thanks for stopping by* ✨
 
