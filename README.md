@@ -50,8 +50,6 @@ An Android app that calculates zakat on gold (ICT602 Mobile Technology assignmen
 ### 🌐 [Portfolio](https://zolfahmizalkhairudin.github.io)
 My personal portfolio website, where I showcase my projects and experience.
 
-### 🚗 Currently building: Curbside Live
-Hold your phone camera on any car and it identifies it in real time using AI (Gemini API).
 
 ## Tech I work with
 
