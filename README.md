@@ -22,8 +22,14 @@
 ## Featured projects
 
 ### ⚖️ [Plainsight](https://github.com/ZolfahmizalKhairudin/plainsight) · [Live demo](https://plainsight-e44x.vercel.app/)
-An AI-powered legal agreement checker. Upload a contract and Plainsight points out what matters in plain language, so you know what you're signing before you sign it.
-My final year project and my biggest build so far. Uses the Gemini API and is deployed on Vercel.
+A web app for reviewing, drafting and improving legal agreements, built as my final year project at UiTM.
+
+- **Agreement review:** upload a PDF, DOCX or TXT file, and Plainsight flags clauses worth a closer look, explains them and shows the original wording
+- **Document chat:** ask follow-up questions about an agreement without uploading it again
+- **Drafting and editing:** generate a draft from a brief, compare saved versions, and export to DOCX or TXT
+- **Scanned PDFs:** English and Malay OCR
+
+**Built with:** React (Vite) · FastAPI · Supabase PostgreSQL with row-level security · Gemini · Tesseract OCR · Vercel · CI tests on every push
 
 ### 🚗 Curbside Live *(in progress)*
 A real-life take on a car-scanner app: hold your phone camera on any car and it identifies it in real time using AI (Gemini API).
@@ -44,6 +50,11 @@ My personal portfolio website, where I showcase my projects and experience.
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
