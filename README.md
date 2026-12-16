@@ -1,93 +1,59 @@
-<div align="center">
+<h1 align="center">Hi, I'm Zolfahmizal 👋</h1>
 
-# Hi, I'm Zolfahmizal.
+<p align="center">
+  Netcentric Computing student at <b>UiTM</b> · building AI-integrated web apps · looking for an internship (Mar–Jun 2027)
+</p>
 
-*CS student by day, horror game dev by night*
-
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTExMWg4aW4zYTN5OXQ3MTIyOWt1dGRlNXN2NDU2cjBmZXlkNzQ2YSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RVCJ3vwebUGDpoy7Tm/giphy.gif" width="300" />
-
-</div>
-
----
-
-### 🎯 What I'm up to
-
-```
-🎓 Studying Computer Science @ UiTM
-🧠 Building Plainsight — an AI that reads the fine print so you don't have to
-📍  Reporting hazards with HazPin
-👻 Occasionally scaring people with Pygame horror games on the side
-```
-
-<div align="center">
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcW15aTJ3ZWgwMHc5OG9mdDBrZDY2dWN4c29ycGZvdzNieWp1cWxzNyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2lu3fIfUbfTStOIXx1/giphy.gif" width="280" />
-</div>
-
-### 🛠 My toolbox
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,php,laravel,mysql,python,react,fastapi,androidstudio,git,figma" />
-
-</div>
-
-### 📌 Projects worth a look
-
-<table>
-<tr>
-<td width="50%">
-
-**🔍 Plainsight**
-AI-powered legal agreement checker.
-Laravel · MySQL · Groq API
-[→ check it out](https://github.com/ZolfahmizalKhairudin/plainsight)
-
-</td>
-<td width="50%">
-
-**📍 HazPin**
-Crowdsourced hazard reporting app.
-Java · Android Studio · Google Maps
-[→ check it out](https://github.com/ZolfahmizalKhairudin/HazPin)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**💰 Gold Zakat Calculator**
-Mobile zakat calculator.
-Java · Android Studio
-[→ check it out](https://github.com/ZolfahmizalKhairudin/Gold-Zakat-Calculator)
-
-</td>
-<td width="50%" align="center">
-
-<img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="180" />
-
-</td>
-</tr>
-</table>
-
-### 📊 The numbers
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ZolfahmizalKhairudin&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZolfahmizalKhairudin&layout=compact&theme=radical&hide_border=true" height="165" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ZolfahmizalKhairudin&theme=radical&hide_border=true" />
-
-</div>
+<p align="center">
+  <a href="https://zolfahmizalkhairudin.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://plainsight-e44x.vercel.app/"><img src="https://img.shields.io/badge/Plainsight-Live%20Demo-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Plainsight live demo"></a>
+</p>
 
 ---
 
-<div align="center">
+## About me
 
-📫 Find me on [Instagram](https://www.instagram.com/zolfahmoi)
+- 🎓 Bachelor's in **Netcentric Computing** at UiTM, after a Diploma in Computer Science (UiTM)
+- 💼 Previously **IT Specialist intern** at Global Elite Ventures Sdn. Bhd., Ipoh (Oct 2024 – Apr 2025)
+- 🔭 Interested in **software development, AI integration and IT infrastructure**
+- 📅 Available for internship: **15 March – 18 June 2027**
+- 🏅 Cisco Networking Academy: *Introduction to IoT and Digital Transformation*
 
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3duNXYyNTdvZWE1ZXI2ZHBpdW1jaHA5Mmxjcm80M3phY3FmM2g4NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/T7VmKwaQNncLfxDmjz/giphy.gif" width="150" />
+## Featured projects
 
-*thanks for stopping by* ✨
+### ⚖️ [Plainsight](https://github.com/ZolfahmizalKhairudin/plainsight) · [Live demo](https://plainsight-e44x.vercel.app/)
+An AI-powered legal agreement checker. Upload a contract and Plainsight points out what matters in plain language, so you know what you're signing before you sign it.
+My final year project and my biggest build so far. Uses the Gemini API and is deployed on Vercel.
 
-</div>
+### 🚗 Curbside Live *(in progress)*
+A real-life take on a car-scanner app: hold your phone camera on any car and it identifies it in real time using AI (Gemini API).
+
+### 🎵 SoundSticker Studio
+A personal web app that turns video clips into WhatsApp sound stickers and sends them straight to WhatsApp. Self-hosted on my laptop and reached remotely through Tailscale.
+
+### ❄️ Industrial Aircond Service Management System
+A web-based system for managing industrial air-conditioning service jobs, designed with use case and sequence diagrams and built to run on XAMPP.
+
+### 🌐 [Portfolio](https://zolfahmizalkhairudin.github.io)
+My personal portfolio website, where I showcase my projects and experience.
+
+## Tech I work with
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco">
+  <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale">
+</p>
+
+## Get in touch
+
+I'm open to internship opportunities. The best way to reach me is through my [portfolio](https://zolfahmizalkhairudin.github.io).
