@@ -1,12 +1,13 @@
 <h1 align="center">Hi, I'm Zolfahmizal 👋</h1>
 
 <p align="center">
-  Netcentric Computing student at <b>UiTM</b> · building AI-integrated web apps · looking for an internship (Mar–Jun 2027)
+  Netcentric Computing student at <b>UiTM</b> · building AI-integrated web and mobile apps · looking for an internship (Mar–Jun 2027)
 </p>
 
 <p align="center">
   <a href="https://zolfahmizalkhairudin.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://plainsight-e44x.vercel.app/"><img src="https://img.shields.io/badge/Plainsight-Live%20Demo-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Plainsight live demo"></a>
+  <a href="mailto:zolfkhairudin47@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
@@ -31,31 +32,43 @@ A web app for reviewing, drafting and improving legal agreements, built as my fi
 
 **Built with:** React (Vite) · FastAPI · Supabase PostgreSQL with row-level security · Gemini · Tesseract OCR · Vercel · CI tests on every push
 
-### 🚗 Curbside Live *(in progress)*
-A real-life take on a car-scanner app: hold your phone camera on any car and it identifies it in real time using AI (Gemini API).
+### 🔊 [SoundSticker Studio](https://github.com/ZolfahmizalKhairudin/soundsticker-studio)
+Turns a video clip into a WhatsApp sound sticker (animated sticker plus its own audio) and sends it to your own WhatsApp chat. Includes a crop tool, trimming up to 10 seconds, sticker packs, history and an optional PIN lock. Self-hosted and reached remotely through Tailscale.
 
-### 🎵 SoundSticker Studio
-A personal web app that turns video clips into WhatsApp sound stickers and sends them straight to WhatsApp. Self-hosted on my laptop and reached remotely through Tailscale.
+**Built with:** Node.js · FFmpeg · Baileys
 
-### ❄️ Industrial Aircond Service Management System
-A web-based system for managing industrial air-conditioning service jobs, designed with use case and sequence diagrams and built to run on XAMPP.
+### 📍 [HazPin](https://github.com/ZolfahmizalKhairudin/HazPin)
+A crowdsourced hazard-reporting Android app (group project, ICT602 Mobile Technology). Users pin hazards on a live map using their GPS location, and an admin web page lists every report.
+
+**Built with:** Java · Android Studio · PHP · MySQL · OpenStreetMap
+
+### 🕌 [Gold Zakat Calculator](https://github.com/ZolfahmizalKhairudin/Gold-Zakat-Calculator)
+An Android app that calculates zakat on gold (ICT602 Mobile Technology assignment).
+
+**Built with:** Java · Android Studio
 
 ### 🌐 [Portfolio](https://zolfahmizalkhairudin.github.io)
 My personal portfolio website, where I showcase my projects and experience.
+
+### 🚗 Currently building: Curbside Live
+Hold your phone camera on any car and it identifies it in real time using AI (Gemini API).
 
 ## Tech I work with
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
@@ -67,4 +80,4 @@ My personal portfolio website, where I showcase my projects and experience.
 
 ## Get in touch
 
-I'm open to internship opportunities. The best way to reach me is through my [portfolio](https://zolfahmizalkhairudin.github.io).
+I'm open to internship opportunities. Email me at **zolfkhairudin47@gmail.com** or visit my [portfolio](https://zolfahmizalkhairudin.github.io).
