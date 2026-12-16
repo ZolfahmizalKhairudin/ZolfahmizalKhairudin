@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Zolfahmizal 👋</h1>
+<h1 align="center">Hi, I'm Zolfahmizal.</h1>
 
 <p align="center">
   Netcentric Computing student at <b>UiTM</b> · building AI-integrated web and mobile apps · looking for an internship (Mar–Jun 2027)
