@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://i.pinimg.com/originals/15/9e/c1/159ec1096748ddcf45e9fd3e8686ddaf.gif" width="480" alt="Cristiano Ronaldo in a red Manchester United kit, pointing">
+</p>
+
 <h1 align="center">
   yo, I'm 9oat3d
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" alt="waving hand">
