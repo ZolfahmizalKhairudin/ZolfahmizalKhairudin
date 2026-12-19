@@ -33,17 +33,6 @@ saw a pothole? pin it on the map so the next guy doesn't eat it.
 **[Gold Zakat Calculator](https://github.com/ZolfahmizalKhairudin/Gold-Zakat-Calculator)**<br>
 does the zakat maths so you don't have to pull out the calculator.
 
-### currently cooking
-
-<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="220" align="right" alt="guy typing calmly while his desk is on fire">
-
-**Curbside Live**. point your phone at any car and it tells you what it is, live.
-yes, it's basically the car scanner from GTA 6. no, I could not wait for the game to come out.
-
-it's going great. totally fine. nothing is on fire. →
-
-<br clear="right">
-
 ### some random facts
 
 - went to military college before I wrote a single line of code. long story
@@ -65,5 +54,6 @@ it's going great. totally fine. nothing is on fire. →
 <p align="center">
   wanna chat? hit me up<br><br>
   <a href="https://zolfahmizalkhairudin.github.io">portfolio</a> ·
+  <a href="https://www.linkedin.com/in/zolfahmizalkhairudin/">linkedin</a> ·
   <a href="mailto:zolfkhairudin47@gmail.com">email</a>
 </p>
