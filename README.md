@@ -21,6 +21,9 @@
 **[Plainsight](https://github.com/ZolfahmizalKhairudin/plainsight)** · [try it](https://plainsight-e44x.vercel.app/)<br>
 nobody reads the terms and conditions. me neither. so I made an AI that reads them for you and points out the sketchy bits.
 
+**[BayarHub](https://github.com/ZolfahmizalKhairudin/BayarHub)** · [try it](https://bayarhub.vercel.app)<br>
+that one friend who "will pay you back later"? not anymore. split the bill equally or by item, tax split fairly, and it converts Asian currencies for trips too.
+
 **[SoundSticker Studio](https://github.com/ZolfahmizalKhairudin/soundsticker-studio)**<br>
 WhatsApp stickers are just funnier with sound. throw in a video, get a sound sticker in your chat. that's it, that's the app.
 
